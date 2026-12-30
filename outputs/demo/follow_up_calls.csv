@@ -1,0 +1,10 @@
+method,calls,share_of_stays_called,returns_reached,share_of_returns_reached,return_rate_among_called
+Simple rule: 3+ stays in past year,21,hidden,hidden,hidden,hidden
+"Model, without diagnosis codes (same number of calls)",21,hidden,hidden,hidden,hidden
+"Model, with diagnosis codes (same number of calls)",21,hidden,hidden,hidden,hidden
+"Model, without diagnosis codes (top 5%)",10,hidden,hidden,hidden,hidden
+"Model, with diagnosis codes (top 5%)",10,hidden,hidden,hidden,hidden
+"Model, without diagnosis codes (top 10%)",21,hidden,hidden,hidden,hidden
+"Model, with diagnosis codes (top 10%)",21,hidden,hidden,hidden,hidden
+"Model, without diagnosis codes (top 20%)",42,hidden,hidden,hidden,hidden
+"Model, with diagnosis codes (top 20%)",42,0.2019,14,0.3333,0.3333

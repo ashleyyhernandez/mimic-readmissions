@@ -1,0 +1,11 @@
+# Patient-level data never goes to GitHub
+data/
+*.csv.gz
+*.db
+*.duckdb
+*.parquet
+# Python & OS
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.DS_Store

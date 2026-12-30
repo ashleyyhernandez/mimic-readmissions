@@ -1,0 +1,9 @@
+step,n_stays
+0a All hospital stays,546028
+0b Inpatient stays (observation-only removed),394826
+Removed: 2 Invalid dates,112
+Removed: 3 Died in hospital,11785
+Removed: 4 Transferred to another acute hospital,2327
+Removed: 5 Left against medical advice,3359
+Removed: 6 Discharged to hospice,5368
+Z Final cohort,371875

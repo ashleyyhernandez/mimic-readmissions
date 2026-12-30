@@ -1,0 +1,7 @@
+measure,value
+auc_with_diagnosis_codes,0.707
+auc_without_diagnosis_codes,0.685
+hf_n_stays,12899.0
+hf_n_patients,7497.0
+hf_n_readmit_30d,2875.0
+hf_rate_unplanned,0.2229

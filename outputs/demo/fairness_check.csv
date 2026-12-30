@@ -1,0 +1,15 @@
+variable,group,n_stays,n_readmit,rate,average_predicted,auc,share_of_returns_reached
+race_group,Black,hidden,hidden,hidden,hidden,hidden,hidden
+race_group,Hispanic/Latino,hidden,hidden,hidden,hidden,hidden,hidden
+race_group,Not recorded,hidden,hidden,hidden,hidden,hidden,hidden
+race_group,Other,hidden,hidden,hidden,hidden,hidden,hidden
+race_group,White,135,29,0.2148,0.1932,0.499,hidden
+gender,F,101,25,0.2475,0.25,0.482,hidden
+gender,M,107,17,0.1589,0.1634,0.488,hidden
+age_group,18-44,hidden,hidden,hidden,hidden,hidden,hidden
+age_group,45-64,96,20,0.2083,0.2135,0.502,hidden
+age_group,65-79,53,12,0.2264,0.172,0.707,hidden
+age_group,80+,hidden,hidden,hidden,hidden,hidden,hidden
+insurance,Medicaid,hidden,hidden,hidden,hidden,hidden,hidden
+insurance,Medicare,hidden,hidden,hidden,hidden,hidden,hidden
+insurance,Other,117,24,0.2051,0.2097,0.383,hidden

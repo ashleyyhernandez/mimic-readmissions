@@ -1,0 +1,12 @@
+{
+  "data": "demo (test only, not real findings)",
+  "n_stays": 208,
+  "n_patients": 92,
+  "n_readmit_30d": 42,
+  "rate_unplanned": 0.2019,
+  "rate_any": 0.2212,
+  "n_died_30d_without_readmission": "hidden",
+  "cv_auc": 0.614,
+  "cv_brier": 0.1603,
+  "brier_if_guessing_average": 0.1612
+}

@@ -1,0 +1,5 @@
+version,n_stays,n_readmit,rate,odds_3plus_stays,odds_liver_disease,odds_cancer
+Original,208,42,0.2019,,,3.7365
+Returns for cancer treatment not counted,208,42,0.2019,,,3.7365
+Cancer-service stays also left out,186,31,0.1667,,,
+All stays with a cancer diagnosis left out,169,28,0.1657,,,

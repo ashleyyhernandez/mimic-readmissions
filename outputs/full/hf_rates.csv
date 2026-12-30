@@ -1,0 +1,86 @@
+variable,group,n_stays,n_readmit,rate
+age_group,18-44,446,103,0.2309
+age_group,45-64,2752,613,0.2227
+age_group,65-79,4778,1136,0.2378
+age_group,80+,4923,1023,0.2078
+gender,F,6180,1309,0.2118
+gender,M,6719,1566,0.2331
+race,AMERICAN INDIAN/ALASKA NATIVE,hidden,hidden,hidden
+race,ASIAN,101,13,0.1287
+race,ASIAN - ASIAN INDIAN,40,13,0.325
+race,ASIAN - CHINESE,164,34,0.2073
+race,ASIAN - KOREAN,hidden,hidden,hidden
+race,ASIAN - SOUTH EAST ASIAN,hidden,hidden,hidden
+race,BLACK/AFRICAN,97,21,0.2165
+race,BLACK/AFRICAN AMERICAN,2528,641,0.2536
+race,BLACK/CAPE VERDEAN,157,33,0.2102
+race,BLACK/CARIBBEAN ISLAND,114,25,0.2193
+race,HISPANIC OR LATINO,130,46,0.3538
+race,HISPANIC/LATINO - CENTRAL AMERICAN,hidden,hidden,hidden
+race,HISPANIC/LATINO - COLUMBIAN,hidden,hidden,hidden
+race,HISPANIC/LATINO - CUBAN,hidden,hidden,hidden
+race,HISPANIC/LATINO - DOMINICAN,112,21,0.1875
+race,HISPANIC/LATINO - GUATEMALAN,hidden,hidden,hidden
+race,HISPANIC/LATINO - HONDURAN,hidden,hidden,hidden
+race,HISPANIC/LATINO - MEXICAN,hidden,hidden,hidden
+race,HISPANIC/LATINO - PUERTO RICAN,255,70,0.2745
+race,HISPANIC/LATINO - SALVADORAN,hidden,hidden,hidden
+race,MULTIPLE RACE/ETHNICITY,hidden,hidden,hidden
+race,NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER,hidden,hidden,hidden
+race,OTHER,386,87,0.2254
+race,PATIENT DECLINED TO ANSWER,hidden,hidden,hidden
+race,PORTUGUESE,51,16,0.3137
+race,SOUTH AMERICAN,hidden,hidden,hidden
+race,UNABLE TO OBTAIN,hidden,hidden,hidden
+race,UNKNOWN,hidden,hidden,hidden
+race,WHITE,7371,1584,0.2149
+race,WHITE - BRAZILIAN,hidden,hidden,hidden
+race,WHITE - EASTERN EUROPEAN,56,14,0.25
+race,WHITE - OTHER EUROPEAN,371,73,0.1968
+race,WHITE - RUSSIAN,476,126,0.2647
+insurance,Medicaid,1609,377,0.2343
+insurance,Medicare,9426,2161,0.2293
+insurance,No charge,hidden,hidden,hidden
+insurance,Other,hidden,hidden,hidden
+insurance,Private,1682,307,0.1825
+insurance,Unknown,hidden,hidden,hidden
+admit_kind,Planned,191,20,0.1047
+admit_kind,Unplanned,12708,2855,0.2247
+los_group,1. Under 2 days,1348,267,0.1981
+los_group,2. 2-3 days,3136,657,0.2095
+los_group,3. 4-6 days,3828,827,0.216
+los_group,4. 7+ days,4587,1124,0.245
+discharge_to,Facility,hidden,hidden,hidden
+discharge_to,Home,3921,665,0.1696
+discharge_to,Home health,5895,1444,0.245
+discharge_to,Unknown,hidden,hidden,hidden
+prior_admits_group,0,5233,757,0.1447
+prior_admits_group,1,3052,611,0.2002
+prior_admits_group,2,1785,454,0.2543
+prior_admits_group,3+,2829,1053,0.3722
+service,CMED,7631,1661,0.2177
+service,CSURG,210,40,0.1905
+service,GYN,hidden,hidden,hidden
+service,MED,4792,1096,0.2287
+service,NMED,hidden,hidden,hidden
+service,NSURG,hidden,hidden,hidden
+service,OMED,173,45,0.2601
+service,ORTHO,hidden,hidden,hidden
+service,PSURG,hidden,hidden,hidden
+service,SURG,hidden,hidden,hidden
+service,TRAUM,hidden,hidden,hidden
+service,TSURG,hidden,hidden,hidden
+service,Unknown,hidden,hidden,hidden
+service,VSURG,hidden,hidden,hidden
+chronic_lung,0,8724,1848,0.2118
+chronic_lung,1,4175,1027,0.246
+diabetes,0,6374,1320,0.2071
+diabetes,1,6525,1555,0.2383
+chronic_kidney,0,5807,1082,0.1863
+chronic_kidney,1,7092,1793,0.2528
+cancer,0,11861,2614,0.2204
+cancer,1,1038,261,0.2514
+liver_disease,0,12250,2704,0.2207
+liver_disease,1,649,171,0.2635
+dementia,0,12222,2755,0.2254
+dementia,1,677,120,0.1773

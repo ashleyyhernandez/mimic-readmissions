@@ -1,0 +1,64 @@
+variable,group,n_stays,n_readmit,rate
+age_group,18-44,hidden,hidden,hidden
+age_group,45-64,96,20,0.2083
+age_group,65-79,53,12,0.2264
+age_group,80+,hidden,hidden,hidden
+gender,F,101,25,0.2475
+gender,M,107,17,0.1589
+race,BLACK/AFRICAN AMERICAN,hidden,hidden,hidden
+race,BLACK/CAPE VERDEAN,hidden,hidden,hidden
+race,HISPANIC OR LATINO,hidden,hidden,hidden
+race,HISPANIC/LATINO - CUBAN,hidden,hidden,hidden
+race,HISPANIC/LATINO - PUERTO RICAN,hidden,hidden,hidden
+race,HISPANIC/LATINO - SALVADORAN,hidden,hidden,hidden
+race,OTHER,hidden,hidden,hidden
+race,PATIENT DECLINED TO ANSWER,hidden,hidden,hidden
+race,PORTUGUESE,hidden,hidden,hidden
+race,UNABLE TO OBTAIN,hidden,hidden,hidden
+race,UNKNOWN,hidden,hidden,hidden
+race,WHITE,130,27,0.2077
+race,WHITE - BRAZILIAN,hidden,hidden,hidden
+race,WHITE - OTHER EUROPEAN,hidden,hidden,hidden
+insurance,Medicaid,hidden,hidden,hidden
+insurance,Medicare,hidden,hidden,hidden
+insurance,Other,117,24,0.2051
+admit_kind,Planned,hidden,hidden,hidden
+admit_kind,Unplanned,hidden,hidden,hidden
+los_group,1. Under 2 days,hidden,hidden,hidden
+los_group,2. 2-3 days,hidden,hidden,hidden
+los_group,3. 4-6 days,66,13,0.197
+los_group,4. 7+ days,79,16,0.2025
+discharge_to,Facility,60,16,0.2667
+discharge_to,Home,72,12,0.1667
+discharge_to,Home health,76,14,0.1842
+prior_admits_group,0,119,18,0.1513
+prior_admits_group,1,43,12,0.2791
+prior_admits_group,2,hidden,hidden,hidden
+prior_admits_group,3+,hidden,hidden,hidden
+service,CMED,hidden,hidden,hidden
+service,CSURG,hidden,hidden,hidden
+service,GYN,hidden,hidden,hidden
+service,MED,72,17,0.2361
+service,NMED,hidden,hidden,hidden
+service,NSURG,hidden,hidden,hidden
+service,OMED,22,11,0.5
+service,ORTHO,hidden,hidden,hidden
+service,PSYCH,hidden,hidden,hidden
+service,SURG,hidden,hidden,hidden
+service,TRAUM,hidden,hidden,hidden
+service,TSURG,hidden,hidden,hidden
+service,VSURG,hidden,hidden,hidden
+heart_failure,0,159,28,0.1761
+heart_failure,1,49,14,0.2857
+chronic_lung,0,hidden,hidden,hidden
+chronic_lung,1,hidden,hidden,hidden
+diabetes,0,123,23,0.187
+diabetes,1,85,19,0.2235
+chronic_kidney,0,153,32,0.2092
+chronic_kidney,1,55,10,0.1818
+cancer,0,169,28,0.1657
+cancer,1,39,14,0.359
+liver_disease,0,hidden,hidden,hidden
+liver_disease,1,hidden,hidden,hidden
+dementia,0,hidden,hidden,hidden
+dementia,1,hidden,hidden,hidden

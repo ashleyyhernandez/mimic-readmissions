@@ -1,0 +1,35 @@
+variable,group,n_stays,n_readmit,rate
+age_group,45-64,hidden,hidden,hidden
+age_group,65-79,hidden,hidden,hidden
+age_group,80+,hidden,hidden,hidden
+gender,F,hidden,hidden,hidden
+gender,M,hidden,hidden,hidden
+race,UNKNOWN,hidden,hidden,hidden
+race,WHITE,hidden,hidden,hidden
+insurance,Medicare,hidden,hidden,hidden
+insurance,Other,hidden,hidden,hidden
+admit_kind,Planned,hidden,hidden,hidden
+admit_kind,Unplanned,hidden,hidden,hidden
+los_group,2. 2-3 days,hidden,hidden,hidden
+los_group,3. 4-6 days,hidden,hidden,hidden
+los_group,4. 7+ days,hidden,hidden,hidden
+discharge_to,Facility,hidden,hidden,hidden
+discharge_to,Home,hidden,hidden,hidden
+discharge_to,Home health,hidden,hidden,hidden
+prior_admits_group,0,hidden,hidden,hidden
+prior_admits_group,1,hidden,hidden,hidden
+prior_admits_group,2,hidden,hidden,hidden
+prior_admits_group,3+,hidden,hidden,hidden
+service,CMED,hidden,hidden,hidden
+service,MED,hidden,hidden,hidden
+service,OMED,hidden,hidden,hidden
+service,SURG,hidden,hidden,hidden
+chronic_lung,0,hidden,hidden,hidden
+chronic_lung,1,hidden,hidden,hidden
+diabetes,0,hidden,hidden,hidden
+diabetes,1,hidden,hidden,hidden
+chronic_kidney,0,hidden,hidden,hidden
+chronic_kidney,1,hidden,hidden,hidden
+cancer,0,hidden,hidden,hidden
+liver_disease,0,hidden,hidden,hidden
+dementia,0,hidden,hidden,hidden

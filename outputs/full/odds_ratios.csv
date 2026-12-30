@@ -1,0 +1,27 @@
+term,odds_ratio,ci_low,ci_high,p_value
+prior_admits_group=3+,3.6008,3.4689,3.7377,0.0
+prior_admits_group=2,2.0933,2.029,2.1595,0.0
+discharge_to=Unknown,1.9542,1.6026,2.3829,0.0
+cancer,1.9169,1.8643,1.971,0.0
+liver_disease,1.6224,1.5573,1.6902,0.0
+prior_admits_group=1,1.579,1.5414,1.6176,0.0
+los_group=4. 7+ days,1.5549,1.5035,1.6081,0.0
+admit_kind=Unplanned,1.3927,1.3502,1.4366,0.0
+discharge_to=Facility,1.3867,1.3442,1.4306,0.0
+discharge_to=Home health,1.3271,1.2918,1.3633,0.0
+los_group=3. 4-6 days,1.2788,1.2378,1.321,0.0
+chronic_kidney,1.2224,1.1854,1.2606,0.0
+heart_failure,1.093,1.0607,1.1263,0.0
+diabetes,1.0835,1.0543,1.1135,0.0
+los_group=2. 2-3 days,1.0709,1.0387,1.1042,0.0
+gender=M,1.0533,1.0287,1.0785,0.0
+chronic_lung,1.0438,1.0155,1.073,0.0023
+age_group=45-64,0.9761,0.9381,1.0156,0.232
+insurance=Medicaid,0.9486,0.9114,0.9874,0.0098
+insurance=Private,0.8682,0.8378,0.8997,0.0
+age_group=65-79,0.8585,0.8185,0.9006,0.0
+insurance=Other,0.8374,0.7778,0.9014,0.0
+age_group=80+,0.8015,0.7604,0.8448,0.0
+dementia,0.799,0.7584,0.8418,0.0
+insurance=No charge,0.7633,0.5413,1.0765,0.1236
+insurance=Unknown,0.7596,0.6797,0.8489,0.0
